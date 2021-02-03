@@ -2,7 +2,7 @@
 
 * 값을 입력받는 방법
 ```
-import.java.util.Scanner;
+import java.util.Scanner;
 
 변수명 : number
 Scanner scanner = new Scanner(System.in);
